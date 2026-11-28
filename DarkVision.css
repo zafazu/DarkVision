@@ -11,13 +11,13 @@
 /* Main */
     :root{
     /* DarkVision Version */
-    --theme-version: 'Dev1.4 / 3.0.0';
+    --theme-version: 'ㅤDev1.4 / 3.0.0';
 
     --code-font: Consolas, Liberation Mono, Menlo, Courier, monospace;
     
     /* Toggles */
     /*t*/ --enable-ascii: true; /*desc: Enable friendly Ascii art*/ /*Name: Ascii*/
-    /*t*/ --ics-full-album-art: false; /*desc: If the panel should grow to fit the entire album art*/ /*Name: Spotify full album art*/
+    /*t*/ --isc-full-album-art: false; /*desc: If the panel should grow to fit the entire album art*/ /*Name: Spotify full album art*/
 }
 
 /* Improved Spotify Controls - ISC */
@@ -32,10 +32,10 @@
     --isc-bg: var(--background-base-low);
     --isc-bg-blur: 2px;
     --isc-bg-brightness: 0.5;
-    --ics-panel-order-activity: 2; /* theme's default: 2 | discord's default 1 */
-    --ics-panel-order-spotify: 1; /* theme's default: 1 | discord's default 2 */
-    --ics-panel-order-voicechat: 3; /* theme's default: 3 | discord's default 3 */
-    --ics-panel-order-user: 4; /* theme's default: 4 | discord's default 4 */
+    --isc-panel-order-activity: 2; /* theme's default: 2 | discord's default 1 */
+    --isc-panel-order-spotify: 1; /* theme's default: 1 | discord's default 2 */
+    --isc-panel-order-voicechat: 3; /* theme's default: 3 | discord's default 3 */
+    --isc-panel-order-user: 4; /* theme's default: 4 | discord's default 4 */
 
     --isc-song-title: var(--text-strong);
     --isc-icon-color: var(--text-default);
@@ -194,13 +194,13 @@
       border: none !important; 
     }
 
-    /*Remove Orbs Devider (From profile)*/
+    /*Remove Orbs Divider (From profile)*/
     .orbChallengesCardContainer_hSuDqh {
       border: none !important;
 }
 
-/* Remove Deviders */
-    /* Remove Friends Devider */
+/* Remove Dividers */
+    /* Remove Friends Divider */
     .divider_y75PxA {
       display: none;
     }
@@ -215,7 +215,7 @@
       display: none !important;
     }
 
-    /*Remove Status (Online) Devider*/
+    /*Remove Status (Online) Divider*/
     .separator_M3qk4j {
       display: none !important;
 }
@@ -503,13 +503,13 @@
     }
 
   /*---===< FULL ALBUM ART >===---*/
-    @property --ics-full-album-art {
+    @property --isc-full-album-art {
       syntax: 'false | true';
       inherits: true;
       initial-value: false;
     }
 
-    @container body style(--ics-full-album-art: true) {
+    @container body style(--isc-full-album-art: true) {
       #vc-spotify-progress-bar {
         transition: margin-top 0.3s ease;
         will-change: margin-top;

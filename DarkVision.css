@@ -619,7 +619,7 @@
   .ratingSelectorContainer_C-o8GY{
   margin-top: 0px;
   padding-top: 24px; /* 24px because padding (16px) + margin (8px) = 24px */
-  background-color: #000000;
+  background-color: var(--main-color, rgb(0,0,0));
 }
 /* Dropdown Item */
   .selectDropdown_vWC4bk{

@@ -7,11 +7,15 @@
     .theme-midnight{
     --main-color: #000000;
 }
+/*Light*/
+    .theme-light{
+    --main-color: #ffffff;
+}
 
 /* Main */
     :root{
     /* DarkVision Version */
-    --theme-version: 'Dev1.4 / 3.0.0';
+    --theme-version: 'ㅤDev1.4 / 3.0.0';
 
     --code-font: Consolas, Liberation Mono, Menlo, Courier, monospace;
     
@@ -58,33 +62,33 @@
 
 /* Light theme - ISC */
   .theme-light {
-  --isc-bg: var(--background-base-low);
-  --isc-bg-blur: 2px;
-  --isc-bg-brightness: 1.05;
+    --isc-bg: var(--background-base-low);
+    --isc-bg-blur: 2px;
+    --isc-bg-brightness: 1.05;
 
-  --isc-scrim-top: hsla(0, 0%, 100%, 0.55);
-  --isc-scrim-mid: hsla(0, 0%, 100%, 0.42);
+    --isc-scrim-top: hsla(0, 0%, 100%, 0.55);
+    --isc-scrim-mid: hsla(0, 0%, 100%, 0.42);
 
-  --isc-song-title: hsl(220, 13%, 10%);
-  --isc-text-secondary: hsl(220, 10%, 20%);
-  --isc-icon-color: hsl(220, 13%, 14%);
-  --isc-text-halo: 0 0 6px hsla(0, 0%, 100%, 0.85), 0 0 2px hsla(0, 0%, 100%, 0.6);
+    --isc-song-title: hsl(220, 13%, 10%);
+    --isc-text-secondary: hsl(220, 10%, 20%);
+    --isc-icon-color: hsl(220, 13%, 14%);
+    --isc-text-halo: 0 0 6px hsla(0, 0%, 100%, 0.85), 0 0 2px hsla(0, 0%, 100%, 0.6);
 
-  --isc-progress-bar: hsl(220, 13%, 16%);
-  --isc-progress-track: hsla(220, 13%, 10%, 0.18);
-  --isc-progress-bar-hover: hsl(141, 45%, 32%);
-  --isc-progress-bar-grab: hsl(0, 0%, 100%);
+    --isc-progress-bar: hsl(220, 13%, 16%);
+    --isc-progress-track: hsla(220, 13%, 10%, 0.18);
+    --isc-progress-bar-hover: hsl(141, 45%, 32%);
+    --isc-progress-bar-grab: hsl(0, 0%, 100%);
 
-  --isc-button-icon: hsl(220, 13%, 16%);
-  --isc-button-icon-hover: hsl(220, 13%, 6%);
-  --isc-button-bg: transparent;
-  --isc-button-bg-hover: hsla(0, 0%, 100%, 0.55);
+    --isc-button-icon: hsl(220, 13%, 16%);
+    --isc-button-icon-hover: hsl(220, 13%, 6%);
+    --isc-button-bg: transparent;
+    --isc-button-bg-hover: hsla(0, 0%, 100%, 0.55);
 
-  --isc-button-toggled-icon: hsl(141, 55%, 26%);
-  --isc-button-toggled-icon-hover: hsl(141, 60%, 20%);
-  --isc-button-bg-base: hsl(141, 45%, 40%);
-  --isc-button-toggled-bg: color-mix(in hsl, var(--isc-button-bg-base), transparent 78%);
-  --isc-button-toggled-bg-hover: color-mix(in hsl, var(--isc-button-bg-base), transparent 66%);
+    --isc-button-toggled-icon: hsl(141, 55%, 26%);
+    --isc-button-toggled-icon-hover: hsl(141, 60%, 20%);
+    --isc-button-bg-base: hsl(141, 45%, 40%);
+    --isc-button-toggled-bg: color-mix(in hsl, var(--isc-button-bg-base), transparent 78%);
+    --isc-button-toggled-bg-hover: color-mix(in hsl, var(--isc-button-bg-base), transparent 66%);
   }
 
   /* Album art */
@@ -166,7 +170,6 @@
     container-name: body;
 }
 
-
 /* Remove Borders */
 
     /* Servers Border */
@@ -208,6 +211,11 @@
     /* Remove Menu Item Divider */
     .menus_nitlyF .menuItem_nitlyF::after {
       display: none !important;
+    }
+
+    /* Remove "UserAgreementsModal" Devider, Aka "Terms of Service and Policy Updates" */
+    .divider_ZaYWLb{
+      display: none;
     }
 
     /* Remove the "Find or start a conversation" */
@@ -599,3 +607,21 @@
   }
 }
 
+/* Context Menus */
+  .menu_M3qk4j, .submenu_M3qk4j {
+    background-color: var(--main-color, rgb(0,0,0)) !important;
+}
+
+/* Modals */
+  .container_dvN-MP, .container_NP5Wv5, .flex_hkRWAH, .content__KoJTP, .problemInfo_C-o8GY, .container_dPPWEK {
+    background-color: var(--main-color, rgb(0,0,0)) !important;
+  }
+  .ratingSelectorContainer_C-o8GY{
+  margin-top: 0px;
+  padding-top: 24px; /* 24px because padding (16px) + margin (8px) = 24px */
+  background-color: #000000;
+}
+/* Dropdown Item */
+  .selectDropdown_vWC4bk{
+    background-color: var(--main-color, rgb(0,0,0)) !important;
+}

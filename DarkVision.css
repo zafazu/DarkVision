@@ -223,6 +223,11 @@
       display: none !important;
     }
 
+    /* Quests "Available until ..." divider */
+    .divider_ZzrVHV{
+        display: none !important;
+    }
+
     /*Remove Status (Online) Divider*/
     .separator_M3qk4j {
       display: none !important;
